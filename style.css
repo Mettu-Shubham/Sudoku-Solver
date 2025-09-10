@@ -1,0 +1,118 @@
+/* General Page Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #0a1f2f, #132f3f);
+  color: #e0f7fa;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #e0f7fa;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Sudoku Grid */
+#sudoku-grid {
+  display: inline-block;
+  padding: 15px;
+  border-radius: 12px;
+  background: #1b2a38;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+table {
+  border-collapse: collapse;
+  margin: auto;
+}
+
+td {
+  border: 1px solid #444;
+  width: 50px;
+  height: 50px;
+}
+
+input.cell {
+  width: 48px;
+  height: 48px;
+  text-align: center;
+  font-size: 20px;
+  border: none;
+  outline: none;
+  background: #3a3d42;
+  color: #f1f1f1;
+  transition: 0.2s ease;
+  border-radius: 4px;
+}
+
+input.cell:focus {
+  background: #00bcd4;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 6px rgba(2, 72, 102, 0.8);
+}
+
+/* Bold borders for 3x3 blocks */
+tr:nth-child(3n) td {
+  border-bottom: 3px solid #00bcd4;
+}
+td:nth-child(3n) {
+  border-right: 3px solid #00bcd4;
+}
+
+/* Top border for the first row */
+tr:first-child td {
+  border-top: 3px solid #00bcd46d;
+}
+
+/* Left border for the first column */
+td:first-child {
+  border-left: 3px solid #00bcd4;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 8px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: 600;
+}
+
+button:nth-child(1) {
+  background: #00bcd4;
+  color: white;
+}
+
+button:nth-child(1):hover {
+  background: #0097a7;
+}
+
+button:nth-child(2) {
+  background: #2c3e50;
+  color: #f1f1f1;
+}
+
+button:nth-child(2):hover {
+  background: #3a4f63;
+}
+
+/* Hide number input arrows */
+input.cell::-webkit-outer-spin-button,
+input.cell::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input.cell {
+  caret-color: transparent;
+}
